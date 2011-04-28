@@ -1,6 +1,6 @@
 This is the reference for functions that are added to the Lua string library. Note, that like anything else in the string library, these functions can be accessed via the `string.method(s, ...)` syntax, or the much more convenient `s:method(...)` syntax. The method signatures provided will not include the first implied string argument.
 
-## `bytes(func)`
+## bytes(func)
 
 **Description**  
 Iterate through or get all the character codes of the string.
