@@ -24,3 +24,54 @@ The capitalised string.
 ("hello world"):capitalize() -- "Hello world"
 ("HELLO WORLD"):capitalize() -- "Hello world"
 ```
+
+## chars(func)
+
+**Description**  
+Iterates through all the characters in the string, passing each one to `func`.
+
+**Parameters**  
+`func`: A function that will receive each character.
+
+**Example**  
+``` lua
+s = ""
+("Hello"):chars(function(c) s = s .. c .. " " end)
+-- s == "H e l l o "
+```
+
+## chomp(sep)
+
+## eachLine(func)
+
+## eachLine(sep, func)
+
+## endWith(suffix)
+
+## includes(pat)
+
+## insert(index, other)
+
+## isLower()
+
+## isUpper()
+
+## ljust(int, padstr)
+
+## lstrip()
+
+## next()
+
+## rjust(int, padstr)
+
+## rstrip()
+
+## split(pat, plain)
+
+## squeeze(other)
+
+## startsWith(prefix)
+
+## strip()
+
+## swapcase()
