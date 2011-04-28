@@ -1,15 +1,20 @@
 This is the reference for functions that are added to the Lua string library. Note, that like anything else in the string library, these functions can be accessed via the `string.method(s, ...)` syntax, or the much more convenient `s:method(...)` syntax. The method signatures provided will not include the first implied string argument.
 
-## bytes(func)
+## bytes(all)
 
 **Description**  
 Iterate through or get all the character codes of the string.
 
 **Parameters**  
-`func` (nil): A function that will receive the character codes as its first parameter.
+`all` (false): Whether or not to return all the character codes in a table.
 
 **Returns**  
-If `func` is nil, then all the character codes of the string will be returned in a table.
+If `all` is true, then all the character codes of the string will be returned in a table. Otherwise the function will return the necessary iterator information for a `for` loop.
+
+**Example**  
+``` lua
+for b in s:bytes() do print(b) end
+```
 
 ## capitalize()
 
@@ -25,26 +30,26 @@ The capitalised string.
 ("HELLO WORLD"):capitalize() -- "Hello world"
 ```
 
-## chars(func)
+## chars()
 
 **Description**  
-Iterates through all the characters in the string, passing each one to `func`.
+Iterates through all the characters in the string.
 
-**Parameters**  
-`func`: A function that will receive each character.
+**Returns**  
+The necessary information for a `for` loop.
 
 **Example**  
 ``` lua
 s = ""
-("Hello"):chars(function(c) s = s .. c .. " " end)
+for c in ("Hello"):chars() do s = s .. c .. " " end
 -- s == "H e l l o "
 ```
 
 ## chomp(sep)
 
-## eachLine(func)
+## lines(sep, all)
 
-## eachLine(sep, func)
+## lines(all)
 
 ## endWith(suffix)
 
