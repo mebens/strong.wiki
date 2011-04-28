@@ -35,4 +35,4 @@ This is the most useful in my opinion, it allows you to repeat a string a certai
 
 ## Division
 
-See the `split` method over at the [[Function Reference]]. Note that when using the division operator the `plain` option is always set to true.
+See the `split` method over at the [[function reference]]. Note that when using the division operator the `plain` option is always set to true.
