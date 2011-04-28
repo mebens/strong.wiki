@@ -18,7 +18,7 @@ This operator allows you to take anything matching the specified pattern out of 
 **Example**
 
 ``` lua
-"com.novafusion.nothing.here" - "%w%.%w%.?" -- "nothing.here"
+"com.novafusion.nothing.here" - "^%w%.%w%.?" -- "nothing.here"
 "Aliens!!!!!!" - "!+$" -- "Aliens"
 ```
 
