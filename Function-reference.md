@@ -45,21 +45,49 @@ for c in ("Hello"):chars() do s = s .. c .. " " end
 -- s == "H e l l o "
 ```
 
-## chomp(sep)
+## chomp(pat)
 
-## lines(sep, all)
+**Description**  
+Removes new lines or the pattern specified off from the end of the string.
 
-## lines(all)
+**Parameters**  
+`pat` (nil): A pattern to use in place of `"[\n\r]"`. Note that '+$' is automatically appended to the pattern.
 
-## endWith(suffix)
+**Returns**  
+The chomped string XD.
 
-## includes(pat)
+## endsWith(suffix)
+
+**Description**  
+Checks if the string ends with `suffix`.
+
+**Parameters**  
+`suffix`: A sub-string to check with. Note this _isn't_ a pattern.
+
+**Returns**  
+True if the string ends with `suffix`, otherwise false.
+
+## includes(pat, plain)
+
+**Description**  
+Checks if a pattern/sub-string is matched in the string.
+
+**Parameters**  
+`pat`: A pattern/sub-string to find in the string.  
+`plain` (false): If true, `pat` will be treated as plain text, not a pattern.
+
+**Returns**  
+True if the string includes the pattern/sub-string specified, false otherwise.
 
 ## insert(index, other)
 
 ## isLower()
 
 ## isUpper()
+
+## lines(sep, all)
+
+## lines(all)
 
 ## ljust(int, padstr)
 
