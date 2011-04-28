@@ -10,3 +10,17 @@ Iterate through or get all the character codes of the string.
 
 **Returns**  
 If `func` is nil, then all the character codes of the string will be returned in a table.
+
+## capitalize()
+
+**Description**  
+Makes sure the first character is upper case, and the rest is lower case.
+
+**Returns**  
+The capitalised string.
+
+**Example**  
+``` lua
+("hello world"):capitalize() -- "Hello world"
+("HELLO WORLD"):capitalize() -- "Hello world"
+```
