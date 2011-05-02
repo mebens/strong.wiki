@@ -84,7 +84,7 @@ True if the string includes the pattern/sub-string specified, false otherwise.
 **Description**  
 Inserts the sub-string `other` in the string at the index specified. This thing can handle positive, negative, and zero indicies. Here's some ASCII art to demonstrate the insertion positions for certain indicies:
 
-``` raw
+```
 ---------------------
 | A | B | C | D | E |
 ---------------------
@@ -95,7 +95,7 @@ Inserts the sub-string `other` in the string at the index specified. This thing 
 Zero is the same as concatenation.
 
 **Parameters**  
-`index`: The index to insert the sub-string `other` at.
+`index`: The index to insert the sub-string `other` at.  
 `other`: The sub-string to insert.
 
 **Returns**  
