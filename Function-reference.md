@@ -81,13 +81,65 @@ True if the string includes the pattern/sub-string specified, false otherwise.
 
 ## insert(index, other)
 
+**Description**  
+Inserts the sub-string `other` in the string at the index specified. This thing can handle positive, negative, and zero indicies. Here's some ASCII art to demonstrate the insertion positions for certain indicies:
+
+``` raw
+---------------------
+| A | B | C | D | E |
+---------------------
+1   2   3   4   5   6
+-6 -5  -4  -3  -2  -1
+```
+
+Zero is the same as concatenation.
+
+**Parameters**  
+`index`: The index to insert the sub-string `other` at.
+`other`: The sub-string to insert.
+
+**Returns**  
+A new string with `other` inserted.
+
 ## isLower()
+
+**Description**  
+Checks whether all the characters in the string are lower-case letters.
+
+**Returns**  
+True if all characters are a lower-case letter; false otherwise.
 
 ## isUpper()
 
+**Description**  
+Checks whether all the characters in the string are upper-case letters.
+
+**Returns**  
+True if all characters are an upper-case letter; false otherwise.
+
 ## lines(sep, all)
 
+**Description**  
+Either iterates through or returns a table of the string split by the pattern `sep`.
+
+**Parameters**  
+`sep`: A pattern to split the string by.
+`all` (false): If true, the function will return the same result as running `s:split(sep)`.
+
+**Returns**  
+Either a table, or the necessary information to iterate.
+
+**Example**  
+``` lua
+for s in ("Foo|Bar|Hello"):lines('|') do
+  print(s)
+end
+```
+
 ## lines(all)
+
+**Description**  
+The same as `lines(sep, all)` but it uses the pattern `[\n\r]+` (newlines) instead of `sep`.
 
 ## ljust(int, padstr)
 
