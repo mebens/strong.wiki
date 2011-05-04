@@ -153,18 +153,31 @@ The same as `lines(sep, all)` but it uses the pattern `[\n\r]+` (newlines) inste
 ## lstrip()
 
 **Description**  
-
+Strips whitespace (including newlines) off from the left-side of the string.
 
 **Returns**  
+The stripped string.
 
+**Example**  
+``` lua
+("  hello "):lstrip() -- "hello "
+("\r\n\n\t\t hello"):lstrip() -- "hello"
+```
 
 ## next()
 
 **Description**  
-
+Advances every character in the string by one. It does this by incrementing their character codes. Be warned, at current it doesn't do any checks for going out of bounds.
 
 **Returns**  
+A new string.
 
+**Example**  
+``` lua
+("a"):next() -- "b"
+("abcdZ"):next() -- "bcdea"
+("101"):next() -- "212"
+```
 
 ## rjust(int, padstr)
 
@@ -180,10 +193,16 @@ The same as `lines(sep, all)` but it uses the pattern `[\n\r]+` (newlines) inste
 ## rstrip()
 
 **Description**  
-
+Strips whitespace (including newlines) off from the right-side of the string.
 
 **Returns**  
+The stripped string.
 
+**Example**  
+``` lua
+(" hello  "):rstrip() -- " hello"
+("hello\r\n\n\t\t "):rstrip() -- "hello"
+```
 
 ## split(pat, plain)
 
