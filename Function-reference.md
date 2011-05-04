@@ -141,20 +141,101 @@ The same as `lines(sep, all)` but it uses the pattern `[\n\r]+` (newlines) inste
 
 ## ljust(int, padstr)
 
+**Description**  
+
+
+**Parameters**  
+
+
+**Returns**  
+
+
 ## lstrip()
+
+**Description**  
+
+
+**Returns**  
+
 
 ## next()
 
+**Description**  
+
+
+**Returns**  
+
+
 ## rjust(int, padstr)
+
+**Description**  
+
+
+**Parameters**  
+
+
+**Returns**  
+
 
 ## rstrip()
 
+**Description**  
+
+
+**Returns**  
+
+
 ## split(pat, plain)
+
+**Description**  
+
+
+**Parameters**  
+
+
+**Returns**  
+
 
 ## squeeze(other)
 
+**Description**  
+
+
+**Parameters**  
+
+
+**Returns**  
+
+
 ## startsWith(prefix)
+
+**Description**  
+
+
+**Parameters**  
+
+
+**Returns**  
+
 
 ## strip()
 
+**Description**  
+
+
+**Returns**  
+
+
 ## swapcase()
+
+**Description**  
+Swaps the case of every alphabetical character. If a character is lowercase, it will be turned into its uppercase partner, and vice versa.
+
+**Returns**  
+A new string with the cases swapped.
+
+**Example**  
+``` lua
+("hElLO"):swapcase() -- "HeLlo"
+("foo12E"):swapcase() -- "FOO12e"
+```
