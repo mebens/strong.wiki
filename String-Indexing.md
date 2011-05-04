@@ -1,6 +1,6 @@
 Strong allows for two types of indexing. These are documented here.
 
-## Brackets Type
+## Brackets
 
 Indexing with brackets (`[]`) allows you to get a single character of a string by provided its index. It's nearly the same as using `s:sub(i, i)` but it returns nil if the index is out of range.
 
@@ -13,7 +13,7 @@ print(s[-1]) -- "o"
 print(s[20]) -- nil
 ```
 
-## Call Type
+## Calling
 
 For more powerful indexing, you can actually call the strings, as in `s(i, j)`. There are three things you can do with it:
 
