@@ -1,3 +1,13 @@
-## 1.0
+## 1.0.1 - May 4, 2011
+
+**Summary**: Nothing has changed in the API, but the implementation of a few things is better.
+
+**Changed**
+
+* A much better implementation of `squeeze`, thanks to [kikito](http://github.com/kikito).
+* Changed uses of `string.len` (in the form of `s:len` of course) to `#s`, making things cleaner.
+* Improved the implementation of `lstrip`/`rstrip` by using the "%s" pattern.
+
+## 1.0 - April 28, 2011
 
 Initial release.
