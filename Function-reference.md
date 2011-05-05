@@ -155,7 +155,7 @@ If `s` is "hello" (length 5), then `s:ljust(10, "!")` would return "hello!!!!!" 
 Finally, if `int` is less than the length of the string, nothing will be done, and the string itself will be returned.
 
 **Parameters**  
-`int`: The length you want the string to be.
+`int`: The length you want the string to be.  
 `padstr` (' '): The sub-string to pad the string by. Default is a space, as you can probably see.
 
 **Returns**  
