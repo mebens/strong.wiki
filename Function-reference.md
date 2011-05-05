@@ -229,21 +229,18 @@ The stripped string.
 ## startsWith(prefix)
 
 **Description**  
-
+Checks whether the string starts with the sub-string `prefix`.
 
 **Parameters**  
-
+`prefix`: The prefix to check for at the start of the string.
 
 **Returns**  
-
+True if the string begins with `prefix`, false otherwise.
 
 ## strip()
 
 **Description**  
-
-
-**Returns**  
-
+Same as using both `lstrip` and `rstrip` on a string. See those two methods.
 
 ## swapcase()
 
