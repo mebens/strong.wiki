@@ -142,13 +142,30 @@ The same as `lines(sep, all)` but it uses the pattern `[\n\r]+` (newlines) inste
 ## ljust(int, padstr)
 
 **Description**  
+Justifies the text by flushing to the left. This means that the function will ensure that the string is of length `int`, by adding on as many instances of `padstr` as needed to the right.
 
+If `s` is "hello" (length 5), then `s:ljust(10, "!")` would return "hello!!!!!" (length 10). However, if we call something like `s:ljust(10, "!!!")`, we'll still get "hello!!!!!", because the function will add them like this:
+
+``` lua
+"hello"
+"hello" .. "!!!"
+"hello!!!" .. "!!" -- making a sub-string for the last bit
+```
+
+Finally, if `int` is less than the length of the string, nothing will be done, and the string itself will be returned.
 
 **Parameters**  
-
+`int`: The length you want the string to be.
+`padstr` (' '): The sub-string to pad the string by. Default is a space, as you can probably see.
 
 **Returns**  
+The left-flushed string.
 
+**Example**  
+``` lua
+("hello"):ljust(10) -- "hello     "
+("boo"):ljust(5, "!") -- "boo!!"
+```
 
 ## lstrip()
 
@@ -182,13 +199,13 @@ A new string.
 ## rjust(int, padstr)
 
 **Description**  
+Same as `ljust`, except it flushes to the right.
 
-
-**Parameters**  
-
-
-**Returns**  
-
+**Example**  
+``` lua
+("hello"):rjust(10) -- "     hello"
+("boo"):rjust(5, "!") -- "!!boo"
+```
 
 ## rstrip()
 
