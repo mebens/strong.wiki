@@ -54,7 +54,7 @@ Removes new lines or the pattern specified off from the end of the string.
 `pat` (nil): A pattern to use in place of `"[\n\r]"`. Note that '+$' is automatically appended to the pattern.
 
 **Returns**  
-The chomped string XD.
+A new string.
 
 ## endsWith(suffix)
 
@@ -224,24 +224,41 @@ The stripped string.
 ## split(pat, plain)
 
 **Description**  
+Splits up a string by a sub-string, returning the resulting sub-strings in a table.
 
+If you don't know how string splitting works, I'll give a little explanation. The function will look for a sub-string/pattern, in this case `pat`, in the string. Every time a match of `pat` is found, the match is removed, and the two remaining halves are split off from each other. This process then continues on the right side that was just split off. When no more occurrences are found, the function stops searching. So all the "halves" that were split off in the process are then (in the case of this function) returned in a table.
 
 **Parameters**  
-
+`pat`: A sub-string/pattern to look split the string by.  
+`plain` (false): If true, `pat` will be treated as plain text, not a pattern. If you do need plain text, then it would be more convenient to use the division operator, see [[Operators]] for more information.
 
 **Returns**  
+A table of the sub-strings that were split off (may be empty).
 
+**Example**  
+``` lua
+t = ("comma,separated,values"):split(',')
+-- t == { "comma", "separated", "values" }
+t = ("1. Write example. 2. Stop talking."):split('%d%.%s')
+-- t == { "Write example.", "Stop talking" }
+```
 
 ## squeeze(other)
 
 **Description**  
-
+If `other` is specified, the function makes sure that `other` occurs only once in succession. Otherwise it makes sure that _any_ character occurs only onces in succession.
 
 **Parameters**  
-
+`other` (nil): An optional pattern to use, instead of any character.
 
 **Returns**  
+A new string.
 
+**Example**  
+``` lua
+("helloo"):squeeze() -- "helo"
+("hello!!!"):squeeze("!") -- "hello!"
+```
 
 ## startsWith(prefix)
 
