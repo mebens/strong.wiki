@@ -1,3 +1,11 @@
+## 1.0.2
+
+**Summary**: Not released yet.
+
+**Added**
+
+* The `center` method.
+
 ## 1.0.1 - May 4, 2011
 
 **Summary**: Nothing has changed in the API, but the implementation of a few things is better.
