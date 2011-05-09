@@ -16,6 +16,19 @@ If `all` is true, then all the character codes of the string will be returned in
 for b in s:bytes() do print(b) end
 ```
 
+## camelize(upper)
+
+**Description**  
+
+**Parameters**  
+`upper` (false): ...
+
+**Returns**  
+
+**Example**  
+``` lua
+```
+
 ## capitalize()
 
 **Description**  
@@ -28,6 +41,21 @@ The capitalised string.
 ``` lua
 ("hello world"):capitalize() -- "Hello world"
 ("HELLO WORLD"):capitalize() -- "Hello world"
+```
+
+## center(int, padstr)
+
+**Description**  
+
+**Parameters**  
+`int`: ...  
+`padstr` (' '): ...
+
+**Returns**  
+
+
+**Example**  
+``` lua
 ```
 
 ## chars()
@@ -288,4 +316,14 @@ A new string with the cases swapped.
 ``` lua
 ("hElLO"):swapcase() -- "HeLlo"
 ("foo12E"):swapcase() -- "FOO12e"
+```
+
+## underscore()
+
+**Description**  
+
+**Returns**  
+
+**Example**
+``` lua
 ```
