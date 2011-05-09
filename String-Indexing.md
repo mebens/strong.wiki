@@ -29,4 +29,5 @@ print(s(2, 4)) -- "ell"
 print(s("ell")) -- "ell"
 print(s("nothere")) -- nil
 print(s("l", 4)) -- "l"
+print(s("l", 5)) -- nil
 ```
