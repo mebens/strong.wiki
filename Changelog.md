@@ -5,6 +5,8 @@
 **Added**
 
 * The `center` method.
+* The `camelize` method.
+* The `underscore` method.
 
 ## 1.0.1 - May 4, 2011
 
