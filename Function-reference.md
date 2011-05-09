@@ -27,6 +27,7 @@ for b in s:bytes() do print(b) end
 
 **Example**  
 ``` lua
+...
 ```
 
 ## capitalize()
@@ -56,6 +57,7 @@ The capitalised string.
 
 **Example**  
 ``` lua
+...
 ```
 
 ## chars()
@@ -326,4 +328,5 @@ A new string with the cases swapped.
 
 **Example**
 ``` lua
+...
 ```
