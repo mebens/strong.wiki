@@ -1,6 +1,6 @@
 ## 1.0.2
 
-**Summary**: Not released yet.
+**Summary**: Added three new methods. `center` was a complement to `ljust` and `rjust`. The others were from Rails' extensions to Ruby's String class.
 
 **Added**
 
