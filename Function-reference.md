@@ -19,15 +19,18 @@ for b in s:bytes() do print(b) end
 ## camelize(upper)
 
 **Description**  
+Transforms the string into camel-case.
 
 **Parameters**  
-`upper` (false): ...
+`upper` (false): Whether or not to capitalise the first letter.
 
 **Returns**  
+The camel-case string.
 
 **Example**  
 ``` lua
-...
+("hello_world"):camelize() -- "helloWorld"
+("foo bar and_all_that"):camelize(true) -- "FooBarAndAllThat"
 ```
 
 ## capitalize()
@@ -47,17 +50,21 @@ The capitalised string.
 ## center(int, padstr)
 
 **Description**  
+Justifies on both the left and the right, which ends up centring the string. See the `ljust` function for more details. The main difference is that an even number of instances of `padstr` added to both the left and the right.
+
+If `center` has to add an uneven number of characters, the function will give preference to left-flushing (adding to the right) over right-flushing.
 
 **Parameters**  
-`int`: ...  
-`padstr` (' '): ...
+`int`: The length you want the string to be.  
+`padstr` (' '): The sub-string to pad the string by. Default is a space, as you can probably see.
 
 **Returns**  
-
+The centred string.
 
 **Example**  
 ``` lua
-...
+("hello"):center(9) -- "  hello  "
+("hello"):center(10, "*") -- "**hello***"
 ```
 
 ## chars()
@@ -323,10 +330,13 @@ A new string with the cases swapped.
 ## underscore()
 
 **Description**  
+The opposite of `camelize`. Converts the string into a lower-case, underscored string.
 
 **Returns**  
+The underscored string.
 
 **Example**
 ``` lua
-...
+("fooBarAndCompany"):underscore() -- "foo_bar_and_company"
+("foo bar AndNothing"):underscore() -- "foo_bar_and_nothing"
 ```
