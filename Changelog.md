@@ -1,8 +1,10 @@
+## 1.0.3 - Aug 16, 2012
+
+A small fix to a couple improper string format characters there were causing problems in LuaJIT.
+
 ## 1.0.2 - May 10, 2011
 
-**Summary**: Added three new methods. `center` was a complement to `ljust` and `rjust`. The others were from Rails' extensions to Ruby's String class.
-
-**Added**
+Added three new methods. `center` was a complement to `ljust` and `rjust`. The others were from Rails' extensions to Ruby's String class.
 
 * The `center` method.
 * The `camelize` method.
@@ -10,9 +12,7 @@
 
 ## 1.0.1 - May 4, 2011
 
-**Summary**: Nothing has changed in the API, but the implementation of a few things is better.
-
-**Changed**
+Nothing has changed in the API, but the implementation of a few things is better.
 
 * A much better implementation of `squeeze`, thanks to [kikito](http://github.com/kikito).
 * Changed uses of `string.len` (in the form of `s:len` of course) to `#s`, making things cleaner.
