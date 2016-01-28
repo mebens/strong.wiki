@@ -36,3 +36,12 @@ This is the most useful in my opinion, it allows you to repeat a string a certai
 ## Division
 
 See the `split` method over at the [[function reference]]. Note that when using the division operator the `plain` option is always set to true.
+
+## Modulo (Interpolation)
+
+Does simple string interpolation by calling `string.format`. Works with a single value or a table of values.
+
+``` lua
+"Hello %s" % "World" -- "Hello World"
+"%s for all, all for %d" % {"One", 1} -- "One for all, all for 1"
+```
